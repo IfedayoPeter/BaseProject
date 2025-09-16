@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>aspnet-Base.API-8e0c274d-0654-4f09-92e9-d0c6c2a45a12</UserSecretsId>
+    <Title>IamKeller.Base.API</Title>
+	<IsPackable>true</IsPackable>
+    <OutputType>Exe</OutputType>
+    <PackageId>IamKeller.Base.API</PackageId>
+    <PackAsTool>False</PackAsTool>
+    <Authors>Ifedayo Awoniyi</Authors>
+    <Copyright>@2025 IamKeller</Copyright>
+    <PackageTags>BaseAPI IamKeller</PackageTags>
+    <PackageReleaseNotes>Initial releaase for BaseAPI</PackageReleaseNotes>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="9.0.0" NoWarn="NU1605" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="9.0.0" NoWarn="NU1605" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="9.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Identity.Web" Version="3.0.0" />
+    <PackageReference Include="Microsoft.Identity.Web.DownstreamApi" Version="3.0.0" />
+    <PackageReference Include="Scalar.AspNetCore" Version="2.0.24" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="7.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <ProjectReference Include="..\Base.Class\Base.Class.csproj" />
+    <ProjectReference Include="..\Base.Data\BaseClass.Data.csproj" />
+  </ItemGroup>
+
+</Project>
